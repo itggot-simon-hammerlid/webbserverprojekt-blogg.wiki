@@ -1,5 +1,21 @@
 # **Datum:** 
 
+## 2019-02-21
+
+# **Vad har du gjort?**
+
+Jag har skissat klart och börjat att koda min sida, samt delvis infört ett login system.
+
+# **Vilka problem jag hade:**
+
+Jag har glömt mycket inom webbutvecklingsämnet och hade därför problem med att få sidan att se ut så som jag ville
+
+# **Vad jag ska göra nästa gång:**  
+
+Försöka få klart layouten för första sidan.
+
+# **Datum:** 
+
 ## 2019-02-07
 
 # **Vad har du gjort?**
@@ -13,3 +29,11 @@
 # **Vad jag ska göra nästa gång:**  
 
 ## Skissa klart
+
+# **Datum:** 
+
+# **Vad har du gjort?**
+
+# **Vilka problem jag hade:**
+
+# **Vad jag ska göra nästa gång:**  
