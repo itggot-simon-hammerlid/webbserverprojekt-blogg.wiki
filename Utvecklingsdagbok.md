@@ -1,5 +1,21 @@
 # **Datum:** 
 
+## 2019-03-07
+
+# **Vad har du gjort?**
+
+## Fixat hur min huvudsida skall se ut
+
+# **Vilka problem jag hade:**
+
+## Css strulade lite
+
+# **Vad jag ska göra nästa gång:**  
+
+## Göra klart css på huvudsidan och sedan införa log in funktion
+
+# **Datum:** 
+
 ## 2019-02-21
 
 # **Vad har du gjort?**
