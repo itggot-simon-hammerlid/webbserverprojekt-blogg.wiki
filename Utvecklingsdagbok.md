@@ -1,5 +1,21 @@
 # **Datum:** 
 
+##2019-03-11
+
+# **Vad har du gjort?**
+
+## Fixat inloggning på min hemsida
+
+# **Vilka problem jag hade:**
+
+## Min sida kraschade när jag skrev in fel värde.
+
+# **Vad jag ska göra nästa gång:** 
+
+Implementera så att när man väl är inloggad så kan man lägga upp bilder och inlägg.
+
+# **Datum:** 
+
 ## 2019-03-07
 
 # **Vad har du gjort?**
