@@ -12,7 +12,7 @@
 
 # **Vad jag ska göra nästa gång:** 
 
-Implementera så att när man väl är inloggad så kan man lägga upp bilder och inlägg.
+## Implementera så att när man väl är inloggad så kan man lägga upp bilder och inlägg.
 
 # **Datum:** 
 
