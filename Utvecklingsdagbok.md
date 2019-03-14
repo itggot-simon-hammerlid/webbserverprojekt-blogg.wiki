@@ -1,5 +1,21 @@
 # **Datum:** 
 
+## 2019-03-14
+
+# **Vad har du gjort?**
+
+## Fixat post funktion samt gjort det så att det går att kolla på inläggen
+
+# **Vilka problem jag hade:**
+
+Visste inte riktigt hur jag skulle lägga in inläggen på en sida.
+
+# **Vad jag ska göra nästa gång:**  
+
+Fixa så att man kan lägga upp en bild.
+
+# **Datum:** 
+
 ## 2019-03-11
 
 # **Vad har du gjort?**
